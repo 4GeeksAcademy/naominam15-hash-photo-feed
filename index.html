@@ -1,0 +1,188 @@
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Photo Feed</title>
+
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet"
+        integrity="sha384-T3c6CoIi6uLrA9TneNEoa7RxnatzjcDSCmG1MXxSR1GAsXEV/Dwwykc2MPK8M2HN" crossorigin="anonymous">
+
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+
+    <link rel="stylesheet" type="text/css" href="styles.css">
+</head>
+
+<body>
+    <div class="container-fluid">
+        <nav class="navbar navbar-expand-lg bg-body-tertiary">
+            <div class="container-fluid">
+                <a class="navbar-brand" href="#">
+                    <div class="fs-4">
+                        <i class="bi bi-instagram p-1 shadow-sm"></i>
+                        <span class="fw-semibold">Instagram</span>
+                    </div>
+                </a>
+                <div class="ms-auto d-flex align-items-center gap-2">
+                    <button class="btn btn-success fs-5" data-bs-toggle="modal" data-bs-target="#Mymodal">
+                        Create a new post
+                    </button>
+                    <div class="dropdown">
+                        <button class="btn text-bg-secondary fs-5 p-1 shadow-sm dropdown-toggle" type="button"
+                            id="settingsDropdown" data-bs-toggle="dropdown" aria-expanded="false">
+                            <i class="bi bi-gear-fill"></i>
+                        </button>
+                        <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="settingsDropdown">
+                            <li><button class="dropdown-item" type="button">Profile</button></li>
+                            <li><button class="dropdown-item" type="button">Accessibility</button></li>
+                            <li><button class="dropdown-item" type="button">Privacy and Data</button></li>
+                            <li>
+                                <hr class="dropdown-divider">
+                            </li>
+                            <li><button class="dropdown-item text-danger" type="button">Log out</button></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <!-- abre modal -->
+        <div class="modal" id="Mymodal" tabindex="-1" aria-labelledby="Mymodal" aria-hidden="true">
+            <div class="modal-dialog">
+                <div class="modal-content">
+                    <div class="modal-header">
+                        <h5 class="modal-title">Create a new post</h5>
+                        <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+                    </div>
+                    <div class="modal-body">
+                        <div class="mb-3">
+                            <label for="formtext" class="form-label fs-5">Caption:</label>
+                            <textarea class="form-control" id="formtext" placeholder="Add the caption of your post here"
+                                rows="3"></textarea>
+                            <div class="my-3">
+                                <i class="bi bi-camera fs-4 p-2 border border-ligh"></i>
+                                <i class="bi bi-geo-alt-fill fs-4 p-2 border border-ligh"></i>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="modal-footer">
+                        <button type="button" class="btn btn-secondary" data-bs-dismiss="modal">Close</button>
+                        <button type="button" class="btn btn-success" data-bs-dismiss="modal">Publish</button>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <!-- ciera modal -->
+        <div class="m-4">
+            <ul class="nav nav-tabs justify-content-center" id="myTab">
+                <li class="nav-item align-content-center">
+                    <a href="#home" class="nav-link active" data-bs-toggle="tab">
+                        <i class="bi bi-grid-3x3-gap-fill fs-4"></i>
+                    </a>
+                </li>
+                <li class="nav-item">
+                    <a href="#profile" class="nav-link" data-bs-toggle="tab">
+                        <i class="bi bi-square-fill fs-4"></i>
+                    </a>
+                </li>
+            </ul>
+            <div class="tab-content">
+                <div class="tab-pane fade show active" id="home">
+                    <div class="row d-flex justify-content-center my-1 shadow-sm">
+                        <div class="col-md-4 p-1">
+                            <img src="https://plus.unsplash.com/premium_photo-1753982281847-591a01b868fa?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="img-fluid">
+
+                        </div>
+                        <div class="col-md-4 p-1">
+                            <img src="https://images.unsplash.com/photo-1753898854513-97ea15851501?q=80&w=1166&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="img-fluid">
+
+                        </div>
+                        <div class="col-md-4 p-1">
+                            <img src="https://images.unsplash.com/photo-1755327897338-5e78428b0d13?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="img-fluid">
+
+                        </div>
+                    </div>
+                    <div class="row d-flex justify-content-center my-1 shadow-sm">
+                        <div class="col-md-4 p-1">
+                            <img src="https://images.unsplash.com/photo-1486421728445-c460298b20b6?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="img-fluid">
+
+
+                        </div>
+                        <div class="col-md-4 p-1">
+                            <img src="https://images.unsplash.com/photo-1755128773522-84dd1fb950c2?q=80&w=1172&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="img-fluid">
+
+                        </div>
+                        <div class="col-md-4 p-1">
+                            <img src="https://images.unsplash.com/photo-1735739904388-201c3396a0c2?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="img-fluid">
+
+                        </div>
+                    </div>
+                    <div class="row d-flex justify-content-center my-1 shadow-sm">
+                        <div class="col-md-4 p-1">
+                            <img src="https://images.unsplash.com/photo-1692643667753-563480a3e952?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="img-fluid">
+
+                        </div>
+                        <div class="col-md-4 p-1">
+                            <img src="https://images.unsplash.com/photo-1759800805756-e7b392059a58?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="img-fluid">
+
+                        </div>
+                        <div class="col-md-4 p-1">
+                            <img src="https://plus.unsplash.com/premium_photo-1726783378862-29baa6f5f7cd?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="img-fluid">
+
+                        </div>
+                    </div>
+                </div>
+                <div class="tab-pane fade" id="profile">
+
+                    <div class="card mx-auto my-4" style="max-width: 540px;">
+                        <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                            <h5 class="mb-0">Breakfast time!</h5>
+                            <small class="text-muted">08/26</small>
+                        </div>
+                        <img src="https://plus.unsplash.com/premium_photo-1753982281847-591a01b868fa?q=80&w=1170&auto=format=fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            class="card-img-top" alt="A happy dog">
+                        <div class="card-body">
+                            <p class="card-text"><strong>204 Likes</strong></p>
+                            <p class="card-text">I love this time of day
+                            </p>
+                        </div>
+                    </div>
+
+                    <div class="card mx-auto my-4" style="max-width: 540px;">
+                        <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                            <h5 class="mb-0">I love the view</h5>
+                            <small class="text-muted">04/09</small>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1753898854513-97ea15851501?q=80&w=1166&auto=format=fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                            class="card-img-top" alt="Coastal city of Croatia">
+                        <div class="card-body">
+                            <p class="card-text"><strong>512 Likes</strong></p>
+                            <p class="card-text">Beautiful view.</p>
+                        </div>
+                    </div>
+                    <div class="card mx-auto my-4" style="max-width: 540px;">
+                        <div class="card-header bg-white d-flex justify-content-between align-items-center">
+                            <h5 class="mb-0">My beautiful city</h5>
+                            <small class="text-muted">02/10</small>
+                        </div>
+                        <img src="https://images.unsplash.com/photo-1755327897338-5e78428b0d13?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D"
+                                class="card-img-top" alt="Coastal city of Croatia">
+                        <div class="card-body">
+                            <p class="card-text"><strong>100 Likes</strong></p>
+                            <p class="card-text">The city.</p>
+                        </div>
+                    </div>
+                </div>
+     </div>
+            <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"
+                integrity="sha384-C6RzsynM9kWDrMNeT87bh95OGNyZPhcTNXj1NW7RuBCsyN/o0jlpcV8Qyq46cDfL"
+                crossorigin="anonymous"></script>
+</body>
+
+</html>
